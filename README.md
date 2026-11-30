@@ -1,5 +1,7 @@
 # Hi, I'm SVR Kishore
 
+![SVR Kishore — Backend, Full-Stack, and Applied AI developer banner](assets/profile-banner.gif)
+
 Computer Science Engineering (CSE) student focused on **Backend Engineering**, **Full-Stack Web Applications**, and **Applied AI Prototypes**.
 
 - **Portfolio:** [svrkishore-glitch.github.io/portfolio](https://svrkishore-glitch.github.io/portfolio/) — Modular static portfolio that syncs GitHub, LeetCode, and GeeksforGeeks data.
